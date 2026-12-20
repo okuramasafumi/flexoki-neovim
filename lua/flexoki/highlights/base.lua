@@ -107,7 +107,7 @@ M.groups = function()
 
 		["TabLine"]     = { fg = c['tx-2'], bg = c['ui']   },
 		["TabLineSel"]  = { fg = c['tx'],   bg = c['ui-3'] },
-		["TabLineFill"] = { fg = c['line'], bg = c['ui']   },
+		["TabLineFill"] = { fg = c['ui-3'], bg = c['ui']   },
 
 		["StatusLine"]       = { fg = c['tx'],   bg = c['ui-3'] },
 		["StatusLineNC"]     = { fg = c['tx-2'], bg = c['ui']   },
@@ -121,14 +121,14 @@ M.groups = function()
 		["FloatBorder"]    = { fg = c['tx-3'], bg = c[floatBorderBg] },
 
 		["WildMenu"]       = { fg = 'NONE',    bg = c['cy-2']     },
-		["Folded"]         = { fg = c['ui-2'], bg = c['alt_bg']   },
-		["FoldColumn"]     = { fg = c['ui-2'], bg = c['alt_bg']   },
+		["Folded"]         = { fg = c['ui-2'], bg = c['bg-2']     },
+		["FoldColumn"]     = { fg = c['ui-2'], bg = c['bg-2']     },
 		["LineNr"]         = { fg = c['tx-3'], bg = 'NONE'        },
 		["Whitespace"]     = { fg = c['tx-3'], bg = 'NONE'        },
 		["WinSeparator"]   = { fg = c['bg-2'], bg = c['bg-2']     },
 		["WinSeparatorNC"] = { fg = c['ui-3'], bg = c['ui-3']     },
 		["WarningMsg"]     = { fg = c['re'],   bg = c['bg']       },
-		["QuickFixLine"]   = { fg = 'NONE',    bg = c['ui2_blue'] },
+		["QuickFixLine"]   = { fg = 'NONE',    bg = c['ui-2'] },
 
 		-- The MatchWord groups don't actually exist, but we define them here
 		-- to link to them in plugin specific files instead of redefining the
@@ -141,11 +141,11 @@ M.groups = function()
 		["Conceal"]   = { fg = 'NONE',  bg = 'NONE' },
 		["Directory"] = { fg = c['bl'], bg = 'NONE' },
 
-		["SpecialKey"] = { fg = c['blue'],   bg = 'NONE', bold = true, },
+		["SpecialKey"] = { fg = c['bl'],     bg = 'NONE', bold = true, },
 		["Title"]      = { fg = c['bl'],     bg = 'NONE', bold = true, },
 		["ErrorMsg"]   = { fg = c['re-2'],   bg = 'NONE', bold = true, },
-		["MoreMsg"]    = { fg = c['orange'], bg = 'NONE' },
-		["Question"]   = { fg = c['orange'], bg = 'NONE' },
+		["MoreMsg"]    = { fg = c['or'],     bg = 'NONE' },
+		["Question"]   = { fg = c['or'],     bg = 'NONE' },
 
 		-- Cursor and selection related
 		["Cursor"]       = { fg = c['bg'], bg = c['tx']             },
