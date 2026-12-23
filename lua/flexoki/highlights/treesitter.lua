@@ -47,7 +47,10 @@ M.groups = function()
 		['@keyword']           = { link = 'Keyword'      },
 		['@exception']         = { link = 'Exception'    },
 
-		['@variable']          = { link = 'Identifier'   },
+		['@variable']           = { fg = c['tx'] },
+		['@variable.parameter'] = { link = 'Identifier' },
+		['@variable.member']    = { fg = c['cy'] },
+
 		['@type']              = { link = 'Type'         },
 		['@type.definition']   = { link = 'Typedef'      },
 		['@storageclass']      = { link = 'StorageClass' },
