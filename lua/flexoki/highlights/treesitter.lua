@@ -51,7 +51,7 @@ M.groups = function()
 		['@variable.parameter'] = { link = 'Identifier' },
 		['@variable.member']    = { fg = c['cy'] },
 
-		['@type']              = { link = 'Type'         },
+		['@type']              = { fg = c['ye'] },
 		['@type.definition']   = { link = 'Typedef'      },
 		['@storageclass']      = { link = 'StorageClass' },
 		['@structure']         = { link = 'Structure'    },
