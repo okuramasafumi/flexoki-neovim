@@ -20,6 +20,7 @@ M.groups = function()
 		['@constant']          = { link = 'Constant'     },
 		['@constant.builtin']  = { link = 'Special'      },
 		['@constant.macro']    = { link = 'Define'       },
+		['@constant.builtin.nil.ruby'] = { link = '@boolean' },
 		['@define']            = { link = 'Define'       },
 		['@macro']             = { link = 'Macro'        },
 		['@string']            = { link = 'String'       },
