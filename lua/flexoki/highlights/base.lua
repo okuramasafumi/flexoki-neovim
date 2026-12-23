@@ -51,7 +51,7 @@ M.groups = function()
 
 		--#region Actual text highlighting
 
-		["Comment"] = { fg = c['tx-3'], bg = 'NONE', italic = false, },
+		["Comment"] = { fg = c['tx-2'], bg = 'NONE', italic = false, },
 
 		["Constant"]  = { fg = c['ye'], bg = 'NONE' },
 		["String"]    = { fg = c['cy'], bg = 'NONE' },
