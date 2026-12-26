@@ -16,6 +16,7 @@ M.groups = function()
 
 		['@comment']           = { link = 'Comment'      },
 		['@punctuation']       = { link = 'Delimiter'    },
+		['@punctuation.special'] = { link = 'SpecialChar' },
 
 		['@constant']          = { link = 'Constant'     },
 		['@constant.builtin']  = { link = 'Special'      },
