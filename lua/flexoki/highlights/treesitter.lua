@@ -50,6 +50,7 @@ M.groups = function()
 		['@exception']         = { link = 'Exception'    },
 
 		['@variable']           = { fg = c['tx'] },
+		['@variable.builtin']   = { fg = c['pu'] },
 		['@variable.parameter'] = { link = 'Identifier' },
 		['@variable.member']    = { fg = c['cy'] },
 
